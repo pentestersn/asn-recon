@@ -1,0 +1,18 @@
+# asns.example.txt — copie ce fichier en asns.txt et mets tes cibles
+# Format accepté : AS27324 ou juste 27324
+# Les lignes qui commencent par # sont ignorées
+
+# Exemple — CBC/Radio-Canada (Canada)
+AS27324
+
+# Exemple — Shaw Communications (Canada)
+# AS6327
+
+# Exemple — Bell Canada
+# AS577
+
+# Exemple — Google
+# AS15169
+
+# Exemple — Cloudflare
+# AS13335

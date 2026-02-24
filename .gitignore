@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+env/
+
+# Fichiers de résultats (contiennent des données sensibles)
+*_results.txt
+*_cidrs.txt
+*.csv
+*.json
+!example_output.json
+
+# Fichiers d'entrée (peuvent contenir des cibles sensibles)
+asns.txt
+targets.txt
+input.txt
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log

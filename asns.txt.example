@@ -1,0 +1,7 @@
+# Fichier exemple — mets tes ASNs ici (un par ligne)
+# Format accepté: AS12345 ou juste 12345
+# Les lignes qui commencent par # sont ignorées
+
+AS12345
+AS67890
+# AS11111  <- commenté, ce sera ignoré
